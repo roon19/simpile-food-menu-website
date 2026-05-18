@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flavoria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="en">
+
+    <nav>
+        <h1 id="logoText">Flavoria 🍴</h1>
+        <div class="nav-links">
+            <button onclick="filterFood('all')" id="btnAll">All</button>
+            <button onclick="filterFood('meal')" id="btnMeals">Meals</button>
+            <button onclick="filterFood('dessert')" id="btnDesserts">Desserts</button>
+            <button onclick="filterFood('drink')" id="btnDrinks">Drinks</button>
+
+            <input type="text" id="searchInput" placeholder="Search food...">
+            
+            <button id="langBtn">العربية</button>
+            <button id="themeBtn">🌙</button>
+        </div>
+    </nav>
+
+    <!-- هنا الكروت هتظهر تلقائياً -->
+    <section class="food-container" id="foodGrid"></section>
+
+    <!-- الـ Popup الخاص بالوصفات -->
+    <div class="popup" id="popup">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup()">&times;</span>
+            <img id="popupImage">
+            <h2 id="popupTitle"></h2>
+            <p id="popupDescription"></p>
+            <h3 id="ingLabel">Ingredients:</h3>
+            <ul id="popupIngredients"></ul>
+            <a id="youtubeLink" href="#" target="_blank">Watch on YouTube</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

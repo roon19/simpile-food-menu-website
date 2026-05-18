@@ -1,0 +1,29 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background: #f8f7f4; color: #333; transition: 0.3s; }
+body.dark { background: #1f1f1f; color: white; }
+body.ar { direction: rtl; }
+
+/* Navbar */
+nav { background: white; padding: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+body.dark nav { background: #2c2c2c; }
+.nav-links { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.nav-links button { padding: 10px 15px; border: none; border-radius: 10px; cursor: pointer; background: #ffe0d2; transition: 0.3s; }
+#themeBtn, #langBtn { background: #333; color: white; }
+#searchInput { padding: 10px; border-radius: 10px; border: 1px solid #ccc; width: 180px; }
+
+/* Grid */
+.food-container { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; padding: 40px; }
+.food-card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: 0.3s; }
+body.dark .food-card { background: #2c2c2c; color: white; }
+.food-card:hover { transform: translateY(-5px); }
+.food-card img { width: 100%; height: 200px; object-fit: cover; }
+.card-content { padding: 20px; }
+.card-content button { background: #ff7043; color: white; border: none; padding: 10px; border-radius: 10px; cursor: pointer; width: 100%; }
+
+/* Popup */
+.popup { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: none; justify-content: center; align-items: center; z-index: 2000; }
+.popup-content { background: white; width: 90%; max-width: 500px; padding: 20px; border-radius: 20px; position: relative; }
+body.dark .popup-content { background: #2c2c2c; }
+.popup-content img { width: 100%; border-radius: 15px; margin-bottom: 15px; }
+.close-btn { position: absolute; top: 10px; right: 20px; font-size: 30px; cursor: pointer; }
+#youtubeLink { display: block; text-align: center; background: red; color: white; padding: 10px; border-radius: 10px; text-decoration: none; margin-top: 15px; }
